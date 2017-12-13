@@ -1,0 +1,1 @@
+Current Version of the last binary release: v0.7.094
