@@ -1,0 +1,1 @@
+Esta seção é destinada a explicar como o projeto EGGTol: Error Generator for Geometric Tolerancing está estruturado.
