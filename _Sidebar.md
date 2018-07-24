@@ -1,1 +1,1 @@
-Current Version of the last binary release: v0.7.094
+Current version of the EGGTol Wiki: v1.0. Last Edit: July, 24th, 2018.
