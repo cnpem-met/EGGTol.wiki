@@ -1,0 +1,1 @@
+Esta página é destinada a exemplificar e definir a estrutura do código fonte do projeto, no qual se encontra dentro da pasta /src (abreviação para Source Code).
